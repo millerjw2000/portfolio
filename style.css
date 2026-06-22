@@ -1,6 +1,8 @@
 :root {
     --primary-color: rgb(255, 255, 255);
     --secondary-color: rgb(242, 242, 243);
+    --link-color: rgb(0, 0, 0);
+    --link-color-hover: rgb(44, 152, 240);
 }
 
 html,body {
@@ -46,6 +48,19 @@ aside h1 {
 .nav_bar {
     margin-top: 1rem;
     font-size: .75rem;
+}
+
+.nav_bar a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+.nav_bar a:hover {
+    border-bottom: 1px solid var(--link-color-hover);
+}
+
+.nav_bar li {
+    margin: 1rem;
 }
 
 main {
